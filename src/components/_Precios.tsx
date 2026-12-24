@@ -413,7 +413,7 @@ const Precios = () => {
                 variant="orange" 
                 size="lg" 
                 asChild 
-                href="/presupuesto"
+                href="/presupuesto/"
               >
                 Solicitar presupuesto gratis
               </CustomButton>

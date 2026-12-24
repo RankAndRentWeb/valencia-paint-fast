@@ -829,7 +829,7 @@ const Index = ({ heroImage, featureImage }: IndexProps = {}) => {
               variant="orange"
               size="lg"
               asChild
-              href="/presupuesto"
+              href="/presupuesto/"
             >
               Pedir presupuesto gratis
             </CustomButton>

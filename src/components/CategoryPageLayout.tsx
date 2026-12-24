@@ -189,7 +189,7 @@ export default function CategoryPageLayout({ category }: CategoryPageLayoutProps
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a
-                    href="/presupuesto"
+                    href="/presupuesto/"
                     className="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
                   >
                     Solicitar Presupuesto Gratis

@@ -224,7 +224,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-white text-blue-600 px-6 py-2 rounded-md font-semibold hover:bg-blue-50 transition-colors"
             >
               Presupuesto gratuito
@@ -330,7 +330,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Presupuesto 24h Gratis
@@ -460,7 +460,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Presupuesto 24h Gratis
@@ -588,7 +588,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Presupuesto Gratuito 24h
@@ -758,7 +758,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Presupuesto Gratuito
@@ -843,7 +843,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Presupuesto Gratuito
@@ -965,7 +965,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Presupuesto Profesional
@@ -1080,7 +1080,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Gratuito
@@ -1228,7 +1228,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Consulta Gratuita
@@ -1383,7 +1383,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Técnico
@@ -1553,7 +1553,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Evaluación Gratuita
@@ -1733,7 +1733,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Análisis Gratuito
@@ -1943,7 +1943,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Consulta Técnica
@@ -2151,7 +2151,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Gratuito
@@ -2358,7 +2358,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Gratis
@@ -2545,7 +2545,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Consulta Gratuita
@@ -2747,7 +2747,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Gratuito
@@ -2977,7 +2977,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Presupuesto Especializado
@@ -3244,7 +3244,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Técnico
@@ -3485,7 +3485,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Gratuito
@@ -3724,7 +3724,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Consulta Técnica
@@ -3957,7 +3957,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Color
@@ -4199,7 +4199,7 @@ export const blogPosts: BlogPost[] = [
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="/presupuesto"
+              href="/presupuesto/"
               className="bg-accent hover:bg-accent/90 text-white px-6 py-3 rounded-md font-medium transition-colors"
             >
               Asesoramiento Gratis
@@ -4289,7 +4289,7 @@ export const blogPosts: BlogPost[] = [
             provincia.
           </p>
           <a
-            href="/presupuesto"
+            href="/presupuesto/"
             className="inline-flex items-center rounded-md px-4 py-2 bg-accent text-accent-foreground hover:bg-accent/90"
           >
             Pedir presupuesto gratis
@@ -4349,7 +4349,7 @@ export const blogPosts: BlogPost[] = [
             ¿Necesitas asesoría de color en tu piso en Valencia?
           </p>
           <a
-            href="/contacto"
+            href="/contacto/"
             className="inline-flex items-center rounded-md px-4 py-2 border border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white"
           >
             Habla con un pintor colorista

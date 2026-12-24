@@ -264,7 +264,7 @@ const Servicios = () => {
                 variant="orange"
                 size="lg"
                 asChild
-                href="/presupuesto"
+                href="/presupuesto/"
               >
                 Pedir presupuesto gratis
               </CustomButton>
@@ -332,7 +332,7 @@ const Servicios = () => {
         {/* === NUEVO: Barra fija de CTA en móvil (mejora conversión) === */}
         <div className="md:hidden fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur border-t p-3 z-40">
           <div className="flex gap-3">
-            <CustomButton variant="orange" size="lg" asChild href="/presupuesto" >
+            <CustomButton variant="orange" size="lg" asChild href="/presupuesto/" >
               Pedir presupuesto
             </CustomButton>
             <CustomButton variant="blue" size="lg" asChild href="tel:+34722208131">

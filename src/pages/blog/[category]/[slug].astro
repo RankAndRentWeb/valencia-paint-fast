@@ -20,6 +20,6 @@ const categoryName = cat?.data?.name ?? catSlug;
 const data = entry.data;
 ---
 
-<SiteLayout title={`${data?.title || 'Blog'} - Pintores Valencia`} description={data?.description ?? data?.excerpt}>
+<SiteLayout title={data?.seoTitle ?? data?.title ?? 'Blog'} description={data?.description ?? data?.excerpt}>
   <BlogPost {entry} {categoryName} />
 </SiteLayout>

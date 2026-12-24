@@ -8,18 +8,18 @@ import { MapPin, Phone } from "lucide-react";
 
 const Zonas = () => {
   const zonas = [
-    { name: "Russafa", link: "/pintores-russafa", description: "Barrio artístico y moderno de Valencia capital", destacado: true },
-    { name: "Benimaclet", link: "/pintores-benimaclet", description: "Zona universitaria con gran actividad", destacado: true },
-    { name: "Centro Histórico", link: "/pintores-centro-valencia", description: "Casco antiguo de Valencia" },
-    { name: "Paterna", link: "/pintores-paterna", description: "Municipio próximo a Valencia capital", destacado: true },
-    { name: "Torrent", link: "/pintores-torrent", description: "Una de las ciudades más importantes de la provincia" },
-    { name: "Mislata", link: "/pintores-mislata", description: "Municipio muy cercano a Valencia capital" },
-    { name: "Burjassot", link: "/pintores-burjassot", description: "Zona norte del área metropolitana" },
-    { name: "Sagunto", link: "/pintores-sagunto", description: "Ciudad histórica al norte de Valencia" },
-    { name: "Xàtiva", link: "/pintores-xativa", description: "Ciudad del interior de la provincia" },
-    { name: "Cullera", link: "/pintores-cullera", description: "Ciudad costera al sur de Valencia" },
-    { name: "Alzira", link: "/pintores-alzira", description: "Capital de La Ribera" },
-    { name: "Gandia", link: "/pintores-gandia", description: "Importante ciudad costera de La Safor" }
+    { name: "Russafa", description: "Barrio artístico y moderno de Valencia capital", destacado: true },
+    { name: "Benimaclet", description: "Zona universitaria con gran actividad", destacado: true },
+    { name: "Centro Histórico", description: "Casco antiguo de Valencia" },
+    { name: "Paterna", description: "Municipio próximo a Valencia capital", destacado: true },
+    { name: "Torrent", description: "Una de las ciudades más importantes de la provincia" },
+    { name: "Mislata", description: "Municipio muy cercano a Valencia capital" },
+    { name: "Burjassot", description: "Zona norte del área metropolitana" },
+    { name: "Sagunto", description: "Ciudad histórica al norte de Valencia" },
+    { name: "Xàtiva", description: "Ciudad del interior de la provincia" },
+    { name: "Cullera", description: "Ciudad costera al sur de Valencia" },
+    { name: "Alzira", description: "Capital de La Ribera" },
+    { name: "Gandia", description: "Importante ciudad costera de La Safor" }
   ];
 
   return (
@@ -88,7 +88,7 @@ const Zonas = () => {
                       className="w-full"
                       variant={zona.destacado ? "default" : "outline"}
                     >
-                      <a href={zona.link}>Ver información de zona</a>
+                      <a href="/presupuesto/">Pedir presupuesto</a>
                     </Button>
                   </div>
                 </CardContent>
@@ -114,7 +114,7 @@ const Zonas = () => {
                 size="lg"
                 className="bg-white hover:bg-blue-500 text-blue-500 hover:text-white border border-blue-500 transition-colors"
               >
-                <a href="/contacto">Contactar</a>
+                <a href="/contacto/">Contactar</a>
               </Button>
             </div>
           </div>

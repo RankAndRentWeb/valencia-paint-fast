@@ -90,7 +90,7 @@ const QuienesSomos = () => {
 
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" className="bg-accent hover:bg-accent/90">
-                  <a href="/presupuesto">
+                  <a href="/presupuesto/">
                     Presupuesto gratuito
                   </a>
                 </Button>
@@ -277,7 +277,7 @@ const QuienesSomos = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-              <a href="/presupuesto">Solicitar presupuesto</a>
+              <a href="/presupuesto/">Solicitar presupuesto</a>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
               <a href="tel:+34722208131" className="flex items-center gap-2">
