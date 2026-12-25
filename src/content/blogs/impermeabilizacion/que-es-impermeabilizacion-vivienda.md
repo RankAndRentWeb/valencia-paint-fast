@@ -1,5 +1,6 @@
 ---
 title: "Qué es la impermeabilización y por qué es esencial para tu vivienda"
+seoTitle: "Qué es la impermeabilización y por qué la necesitas"
 excerpt: "Qué es la impermeabilización, por qué es clave para evitar filtraciones y humedades, y los sistemas más efectivos según la superficie."
 categorySlug: "impermeabilizacion"
 postSlug: "que-es-impermeabilizacion-vivienda"

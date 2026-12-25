@@ -47,6 +47,7 @@ const blogs = defineCollection({
   type: 'content',
   schema: ({ slug }) => z.object({
     title: z.string(),
+    seoTitle: z.string().max(60).optional(), // título corto para Google; el H1 usa title
     excerpt: z.string().optional(),
     categorySlug: z.string(), // "gotele" | "impermeabilizacion" | "colores" | "fachadas" | "barnices"
     postSlug: z.string().optional(),

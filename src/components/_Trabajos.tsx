@@ -247,10 +247,10 @@ const Trabajos = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-gradient-cta shadow-cta">
-                <a href="/presupuesto">Solicitar presupuesto</a>
+                <a href="/presupuesto/">Solicitar presupuesto</a>
               </Button>
               <Button asChild size="lg" className="bg-white hover:bg-blue-500 text-blue-500 hover:text-white border border-blue-500 transition-colors">
-                <a href="/contacto">Ver más trabajos</a>
+                <a href="/contacto/">Ver más trabajos</a>
               </Button>
             </div>
           </div>

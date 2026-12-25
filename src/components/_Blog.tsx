@@ -267,7 +267,7 @@ const Blog = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
-                  href="/presupuesto"
+                  href="/presupuesto/"
                   className="bg-accent hover:bg-accent/90 text-white px-8 py-3 rounded-md font-semibold transition-colors"
                 >
                   Presupuesto 24h Gratis

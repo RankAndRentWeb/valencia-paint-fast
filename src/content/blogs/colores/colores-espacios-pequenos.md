@@ -3,13 +3,11 @@ title: "Los mejores colores para espacios pequeños"
 excerpt: "Descubre qué colores usar para que tu casa parezca más grande y luminosa."
 categorySlug: "colores"
 postSlug: "colores-espacios-pequenos"
-cover: "/assets/blog/colores-espacios-pequenos.jpg"
+cover: "/_blog/colores-espacios-pequenos.jpg"
 date: "2025-10-01"
 tags: ["colores claros", "espacios pequeños", "trucos decoración"]
 description: "Guía de colores para ampliar visualmente espacios pequeños."
 ---
-
-# Los mejores colores para espacios pequeños
 
 Si tienes una casa o habitación pequeña, elegir los colores adecuados puede hacer que parezca mucho más grande y luminosa. Te contamos los trucos que utilizan los profesionales.
 

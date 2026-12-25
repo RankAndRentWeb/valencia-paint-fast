@@ -1,15 +1,14 @@
 ---
 title: "¿Por qué usar pasta para gotelé? Todo lo que deberías saber antes de alisar paredes"
+seoTitle: "Pasta para gotelé: qué es, ventajas y cómo aplicarla"
 excerpt: "Descubre por qué la pasta para gotelé es una opción popular para alisar paredes."
 categorySlug: "gotele"
 postSlug: "pasta-para-gotele"
-cover: "/assets/blog/pasta-gotele.jpg"
+cover: "/_blog/aplicacion-masilla-alisar-paredes.jpg"
 date: "2025-11-08"
 tags: ["pasta para gotelé", "alisar gotelé", "pasta alisar paredes"]
-description: "Descubre por qué la pasta para gotelé es una opción popular para alisar paredes. Aprende sus beneficios, cómo aplicarla correctamente y qué debes tener en cuenta antes de usarla."
+description: "Qué es la pasta para gotelé, qué ventajas tiene, cómo aplicarla correctamente y qué debes tener en cuenta antes de alisar tus paredes."
 ---
-
-# Pasta para gotelé: Todo lo que necesitas saber antes de alisar tus paredes
 
 Si tienes gotelé en las paredes de tu hogar, sabes que puede ser complicado conseguir un acabado liso sin tener que recurrir a métodos costosos y complicados. La pasta para gotelé es una excelente opción para alisar esas superficies de manera eficiente. En este artículo, exploraremos qué es la pasta para gotelé, cómo aplicarla y todo lo que necesitas saber antes de usarla en tus paredes.
 
